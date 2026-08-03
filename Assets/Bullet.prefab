@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 153838902636956034}
   - component: {fileID: 454780327909632395}
   - component: {fileID: 6992404696418731388}
+  - component: {fileID: 3288709616990289562}
   - component: {fileID: 6690651527928659452}
   m_Layer: 0
   m_Name: Bullet
@@ -120,6 +121,19 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &3288709616990289562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7519547459788316766}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51ef256992151634f8d99f77a615a306, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Bullet
+  speed: 10
 --- !u!58 &6690651527928659452
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -150,7 +164,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
